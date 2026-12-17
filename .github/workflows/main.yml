@@ -2,7 +2,7 @@ name: Build Fabric Mod
 
 on:
   push:
-    branches: [ "main", "feature/**", "phase-7-*" ]
+    branches: [ "main", "feature/**", "phase-7-*", "phase-8-*" ]
   workflow_dispatch:
 
 jobs:
