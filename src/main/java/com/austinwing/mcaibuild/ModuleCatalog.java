@@ -18,6 +18,7 @@ public final class ModuleCatalog {
         new Module("Planning", "Materials + storage", "Review building materials (M)."),
         new Module("Planning", "Selection analyzer", "Mark corners with J and K; open with N."),
         new Module("World", "Redstone detector", "Inspect redstone in permitted worlds (O)."),
+        new Module("World", "Navigation + terrain", "Singleplayer heading assist and local surface preview."),
         new Module("World", "World Intel", "Open existing world tools (P).")
     );
     public static List<Module> search(String category, String query) {
