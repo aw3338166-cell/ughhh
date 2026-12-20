@@ -15,7 +15,8 @@
     ],
     "client": [
       "com.austinwing.mcaibuild.SchematicBuilderClient",
-      "com.austinwing.mcaibuild.SelectionAnalyzerClient"
+      "com.austinwing.mcaibuild.SelectionAnalyzerClient",
+      "com.austinwing.mcaibuild.NavigationClient"
     ]
   },
   "depends": {
