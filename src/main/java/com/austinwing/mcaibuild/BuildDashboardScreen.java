@@ -65,6 +65,7 @@ public final class BuildDashboardScreen extends Screen {
             case "Materials + storage" -> SchematicBuilderClient.dashboardOpenMaterials();
             case "Selection analyzer" -> client.setScreen(new SelectionAnalyzerScreen());
             case "Redstone detector" -> SchematicBuilderClient.openRedstoneDetector();
+            case "Navigation + terrain" -> client.setScreen(new NavigationScreen());
             case "World Intel" -> SchematicBuilderClient.openWorldIntel();
         }
     }
